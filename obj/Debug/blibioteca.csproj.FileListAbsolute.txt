@@ -1,0 +1,5 @@
+C:\Users\sergi\Documents\SharpDevelop Projects\blibioteca\blibioteca\obj\Debug\blibioteca.csprojResolveAssemblyReference.cache
+C:\Users\sergi\Documents\SharpDevelop Projects\blibioteca\blibioteca\bin\Debug\blibioteca.exe
+C:\Users\sergi\Documents\SharpDevelop Projects\blibioteca\blibioteca\bin\Debug\blibioteca.pdb
+C:\Users\sergi\Documents\SharpDevelop Projects\blibioteca\blibioteca\obj\Debug\blibioteca.exe
+C:\Users\sergi\Documents\SharpDevelop Projects\blibioteca\blibioteca\obj\Debug\blibioteca.pdb
